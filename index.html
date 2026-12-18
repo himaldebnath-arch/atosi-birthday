@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Atosi ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="birthday-page">
+
+    <!-- FIRST PAGE: BIRTHDAY COVER -->
+
+    <div class="decoration">♡ ✨ ♡ ✨ ♡</div>
+
+    <p class="top-text">
+      A Special Day For Someone Special
+    </p>
+
+    <h1>Happy Birthday</h1>
+    <h2>Atosi ❤️</h2>
+
+    <p class="subtitle">
+      A little surprise is waiting for you...
+    </p>
+
+    <div class="balloon-area">
+
+      <button class="balloon pink" data-word="Happy" aria-label="Pink balloon">
+        <span>♡</span>
+        <i class="string"></i>
+      </button>
+
+      <button class="balloon purple" data-word="Birthday" aria-label="Purple balloon">
+        <span>♡</span>
+        <i class="string"></i>
+      </button>
+
+      <button class="balloon gold" data-word="To You" aria-label="Golden balloon">
+        <span>♡</span>
+        <i class="string"></i>
+      </button>
+
+    </div>
+
+    <div class="words" id="words"></div>
+
+    <p id="instruction">
+      Tap the balloons one by one 🎈
+    </p>
+
+    <section id="surprise" class="hidden">
+
+      <h2>Happy Birthday To You! 🎂</h2>
+
+      <p>
+        Your little surprise is just beginning...
+      </p>
+
+      <button id="continueBtn">
+        Open Your Surprise 💌
+      </button>
+
+    </section>
+
+    <p class="footer">Made with love ❤️</p>
+
+
+    <!-- SECOND PAGE: ROYAL BIRTHDAY DOOR -->
+
+    <section id="doorScene" class="hidden">
+
+      <p class="door-subtitle">
+        A Magical Surprise Awaits
+      </p>
+
+      <h2 class="door-heading">
+        A Special Gift For You
+      </h2>
+
+      <div class="royal-door">
+
+        <div class="door-frame">
+
+          <div class="door-panel left-door">
+            <div class="door-decoration">❀</div>
+            <div class="door-inner"></div>
+            <div class="door-handle"></div>
+          </div>
+
+          <div class="door-panel right-door">
+            <div class="door-decoration">❀</div>
+            <div class="door-inner"></div>
+            <div class="door-handle"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <p class="door-message" id="doorMessage">
+        Tap below to open your magical surprise ❤️
+      </p>
+
+      <button id="openDoorBtn">
+        Open The Door ✨
+      </button>
+
+    </section>
+
+
+    <!-- THIRD PAGE: BIRTHDAY CAKE -->
+
+    <section id="cakeScene" class="hidden">
+
+      <p class="cake-subtitle">
+        A Wish Made Just For You
+      </p>
+
+      <h2 class="cake-heading">
+        Make A Wish, Atosi! ❤️
+      </h2>
+
+      <div class="cake-area" id="cakeArea">
+
+        <div class="candles">
+
+          <span class="candle">
+            <i class="flame"></i>
+          </span>
+
+          <span class="candle">
+            <i class="flame"></i>
+          </span>
+
+          <span class="candle">
+            <i class="flame"></i>
+          </span>
+
+        </div>
+
+        <div class="cake">
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+
+      </div>
+
+      <p id="cakeMessage">
+        Tap the cake to blow out the candles 🕯️
+      </p>
+
+      <button id="blowBtn">
+        Blow The Candles ✨
+      </button>
+
+
+      <!-- GIFT SCENE -->
+
+      <div id="giftScene" class="hidden">
+
+        <h2>Your Special Gift 🎁</h2>
+
+        <p>A little surprise is waiting inside...</p>
+
+        <div class="gift-box">🎁</div>
+
+        <button id="openGiftBtn">
+          Open Your Gift ❤️
+        </button>
+
+      </div>
+
+
+      <!-- PHOTO MEMORY GALLERY -->
+
+      <div id="memoryScene" class="hidden">
+
+        <h2>Beautiful Memories ❤️</h2>
+
+        <p class="memory-subtitle">
+          Every picture holds a special memory...
+        </p>
+
+        <div class="memory-card">
+
+          <img
+            id="memoryPhoto"
+            src="Photo/Photo1.jpg"
+            alt="Beautiful memory"
+          >
+
+          <p id="photoNumber">
+            Memory 1 of 5
+          </p>
+
+        </div>
+
+        <button id="nextPhotoBtn">
+          Next Memory ➜
+        </button>
+
+      </div>
+
+
+      <!-- SPECIAL LETTER -->
+
+      <div id="letterScene" class="hidden">
+
+        <p class="letter-subtitle">
+          A Message From My Heart
+        </p>
+
+        <h2>A Special Letter For You 💌</h2>
+
+        <div id="envelope" class="envelope">
+
+          <div class="envelope-flap"></div>
+          <div class="envelope-heart">❤️</div>
+          <p>For Atosi</p>
+
+        </div>
+
+        <p id="letterHint">
+          Tap the envelope to open it ❤️
+        </p>
+
+
+        <!-- LETTER CONTENT -->
+
+        <div id="letterContent" class="hidden">
+
+          <div class="letter-paper">
+
+            <h2>Dear Atosi ❤️</h2>
+
+            <p id="letterText">
+              প্রিয় অতসী,
+
+              তোকে জানাই জন্মদিনের অনেক অনেক শুভেচ্ছা। ❤️
+
+              তোর জন্মদিনে একটু স্পেশাল কিছু করার চেষ্টা করলাম। জানি না, আমার এই ছোট্ট আয়োজনটা তোর কতটা পছন্দ হবে। তবুও আমার পক্ষ থেকে তোকে একটা সুন্দর সারপ্রাইজ দেওয়ার সর্বোচ্চ চেষ্টা করেছি।
+
+              আশা করি, এই ছোট্ট আয়োজনটা তোর মুখে একটুখানি হাসি ফোটাবে।
+
+              ইতি,
+              তোর বন্ধু
+              হিমেল ❤️
+            </p>
+
+            <p class="letter-ending">
+              With lots of love ❤️
+            </p>
+
+            <!-- BUTTON AFTER THE LETTER -->
+
+            <button id="letterContinueBtn" class="ending-button">
+              One Last Thing... ✨
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- FINAL BIRTHDAY ENDING -->
+
+      <section id="endingScene" class="hidden">
+
+        <div class="ending-stars">
+          ✦ ✧ ✨ ✧ ✦
+        </div>
+
+        <p class="ending-subtitle">
+          A Little Surprise For You
+        </p>
+
+        <h1 class="ending-title">
+          Happy Birthday
+        </h1>
+
+        <h2 class="ending-name">
+          Atosi ❤️
+        </h2>
+
+        <div class="ending-divider">
+          ♡ ✨ ♡
+        </div>
+
+        <p class="ending-message">
+          This little surprise ends here,<br>
+          but the memories stay forever. ❤️
+        </p>
+
+        <p class="ending-wish">
+          May your life always be filled with happiness,
+          beautiful memories and endless smiles.
+        </p>
+
+        <p class="ending-signature">
+          Stay Happy. Stay Blessed. ✨
+        </p>
+
+        <p class="ending-from">
+          — Your Friend, Himel ❤️
+        </p>
+
+        <button id="replayBtn" class="ending-button">
+          ↻ Replay Surprise
+        </button>
+
+        <p class="ending-footer">
+          Made with love, just for you ❤️
+        </p>
+
+      </section>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
